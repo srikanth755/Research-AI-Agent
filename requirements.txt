@@ -1,0 +1,27 @@
+# --- LangChain / LangGraph core ---
+langchain
+langchain-openai
+langchain-community
+langchain-ollama
+langgraph
+
+# --- Tools & Data ---
+tavily-python
+arxiv
+pymupdf
+pdfplumber
+requests
+
+# --- Vector Store & Embeddings ---
+faiss-cpu
+# langchain-chroma       # uncomment if using Chroma instead of FAISS
+pinecone
+langchain-pinecone
+
+# --- Backend & Frontend ---
+fastapi
+uvicorn
+streamlit
+
+# --- Utilities ---
+python-dotenv

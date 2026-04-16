@@ -1,0 +1,32 @@
+# --- Environment ---
+.env
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Vector DB / Data ---
+*.faiss
+faiss_index/
+chroma_db/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+Thumbs.db
+.DS_Store
+
+# --- Misc ---
+*.log
